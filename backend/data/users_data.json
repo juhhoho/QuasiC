@@ -1,0 +1,62 @@
+{
+  "kimjunho": {
+    "delivery": {
+      "orders": 28,
+      "avg_rating": 4.7,
+      "reviews": 14
+    },
+    "solbank": {
+      "transfer_count": 35,
+      "savings_accounts": 2,
+      "account_age_months": 18
+    }
+  },
+  "leesumin": {
+    "delivery": {
+      "orders": 5,
+      "avg_rating": 3.9,
+      "reviews": 2
+    },
+    "solbank": {
+      "transfer_count": 7,
+      "savings_accounts": 0,
+      "account_age_months": 4
+    }
+  },
+  "parkhyunjin": {
+    "delivery": {
+      "orders": 64,
+      "avg_rating": 4.9,
+      "reviews": 38
+    },
+    "solbank": {
+      "transfer_count": 51,
+      "savings_accounts": 3,
+      "account_age_months": 24
+    }
+  },
+  "choiseungmin": {
+    "delivery": {
+      "orders": 15,
+      "avg_rating": 4.2,
+      "reviews": 8
+    },
+    "solbank": {
+      "transfer_count": 25,
+      "savings_accounts": 1,
+      "account_age_months": 12
+    }
+  },
+  "kimyuna": {
+    "delivery": {
+      "orders": 42,
+      "avg_rating": 4.8,
+      "reviews": 25
+    },
+    "solbank": {
+      "transfer_count": 38,
+      "savings_accounts": 2,
+      "account_age_months": 20
+    }
+  }
+} 
